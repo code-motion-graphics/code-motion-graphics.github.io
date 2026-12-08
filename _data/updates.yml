@@ -1,4 +1,20 @@
 # 更新履歴（マニュアルとスキル）。新しいものを上に足す。kind：manual／skill
+- date: 2026-12-09
+  kind: skill
+  title: スキル 1.4.1
+  summary: 解説アニメのキットで、吹き出しの字がセリフの声に合わせて1字ずつ出るようにしました。声を文字起こしして各字の「声に出た秒」を作る tools/voice_times.py を追加し、吹き出しの出入りと人物の口の動きも声の秒から自動で決まります（台本に秒を手で書く必要がなくなりました）。
+- date: 2026-12-09
+  kind: skill
+  title: スキル 1.4
+  summary: 解説アニメの格上げキット（templates/explainer-kit/）を追加しました。棒人間の解説動画で、吹き出しや文字の箱が「パワポの図形」に見えて安っぽくなる問題を直す雛形です。関節で動く人物、光と厚みのある吹き出し・見積書と判子・ラウンド表・金額ゲージ・結果のカード、声（Gemini TTS）と静かなBGMを重ねる tools/mix.py が入っています。AIにそのまま渡せる指示文は references/explainer-anime.md にあります。あわせて、高速カットのダークMV・トレーラーのキット（templates/fastcut-mv-kit/）、リリックモーションの型 L114〜L125、MV制作キットの出力前の関門（tools/gate.cjs）を追加しました。
+- date: 2026-11-27
+  kind: skill
+  title: スキル 1.3.1
+  summary: MV制作キットで、色を替えた字が隣の字に重なる不具合を直しました。字の隠れ・はみ出しを全行で測る監査（engine/audit.js）と、場面表の新しい指定（bgOnly・flat・over）を追加しました。
+- date: 2026-11-27
+  kind: skill
+  title: スキル 1.3
+  summary: 歌1曲のMVを作るキット（templates/mv-kit/）とリリックモーションの型を追加しました。生成画像を3層に分け、歌詞の字を絵の中に溶かして全行で動かします。
 - date: 2026-10-25
   kind: skill
   title: スキル 1.2.2
